@@ -178,7 +178,7 @@ The backend provides these main API endpoints:
 
 == Additional Information ==
 '''License:'''
-This project is licensed under the MIT License - see the [[LICENSE]] file for details.
+This project is licensed under the MIT License - see the [LICENSE file](https://github.com/yourusername/Social-Network-Demo-Project/blob/main/LICENSE) for details.
 
 '''Acknowledgments:'''
 * React team for the amazing framework
